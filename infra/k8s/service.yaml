@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: great-bose-d0008a2107-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: great-bose-d0008a2107
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
